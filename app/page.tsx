@@ -137,7 +137,7 @@ function AppContent({
         {/* Sidebar */}
         <aside className="absolute right-full top-[88px] pr-10 w-56 pt-1 -translate-x-20" style={slideStyle(0)}>
           <h1 className="font-[family-name:var(--font-heading)] font-medium text-[26px] leading-[1.1] tracking-[-0.6px] text-[#00150d] mb-8">
-            Stablecoin Wallet<br />for Agents
+            Agent Wallets
           </h1>
           <nav className="border-l border-[rgba(0,0,0,0.1)] flex flex-col gap-2">
             <SidebarItem active={false} completed={true} label="Create wallet" />
