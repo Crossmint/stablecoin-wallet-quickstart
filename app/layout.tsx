@@ -24,7 +24,7 @@ export default function RootLayout({
       className={`antialiased font-sans ${geist.variable} ${fontMono.variable} ${manrope.variable}`}
     >
       <head>
-        <title>Stablecoin Wallet Quickstart</title>
+        <title>Agent Wallets Quickstart</title>
       </head>
       <body>
         <CrossmintProvider apiKey={process.env.NEXT_PUBLIC_CROSSMINT_CLIENT_API_KEY!}>
